@@ -1,0 +1,10 @@
+{
+  "id": "progress-monitor",
+  "name": "Progress Monitor",
+  "description": "监控 Agent 回复，当检测到任务完成但未通知用户时，自动通过 Feishu 发送提醒",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
